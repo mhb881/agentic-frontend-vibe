@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Fern &amp; Clay — Neighbourhood Plant Shop &amp; Working Greenhouse, Stoke
+      Newington
+    </title>
+    <meta
+      name="description"
+      content="Fern & Clay is an independent plant shop and working greenhouse at 48 Stoke Newington Church Street, London N16. Houseplants, woodland ferns, unglazed terracotta, repotting, and small workshops."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Fern & Clay home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.35"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 21V7" />
+              <path d="M12 15c-4.5 0-7-2.5-7-6 3.5 0 6 2 7 6Z" />
+              <path d="M12 11c4.5 0 7-2.5 7-6-3.5 0-6 2-7 6Z" />
+              <path d="M7 21h10" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Fern &amp; Clay</span>
+            <span class="brand-place">Stoke Newington · N16</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle-label">Menu</span>
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+        </button>
+
+        <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#plants">Plants</a></li>
+            <li><a href="#plant-care">Plant care</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#delivery">Delivery</a></li>
+            <li><a href="#visit">Visit &amp; hours</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="top" class="hero" aria-labelledby="hero-heading">
+        <div class="hero-media">
+          <img
+            src="images/hero-greenhouse.jpg"
+            alt="Inside the Fern & Clay glasshouse: misted Victorian glass panes, weathered brick walls, aged timber staging, and leafy ferns in unglazed terracotta pots."
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-panel">
+            <p class="eyebrow">48 Stoke Newington Church Street · London N16</p>
+            <h1 id="hero-heading">
+              A neighbourhood plant shop and working greenhouse.
+            </h1>
+            <p class="hero-lead">
+              Behind a weathered brick shopfront opposite Clissold Park, we keep
+              houseplants, woodland ferns, and unglazed terracotta under fogged
+              glass. Stop in for plants suited to London light, peat-free
+              potting mixes, and practical care advice.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#plants"
+                >See plants in stock</a
+              >
+              <a class="button button-ghost" href="#visit"
+                >Hours &amp; directions</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-strip">
+          <div class="container hero-strip-grid">
+            <div class="strip-item">
+              <span class="strip-label">This week</span>
+              <span class="strip-value"
+                >Tue–Fri 10:00–18:00 · Sat 09:30–17:30 · Sun 10:30–16:00</span
+              >
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Potting bench</span>
+              <span class="strip-value"
+                >Walk-in repotting and plant clinic Tuesday to Friday</span
+              >
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Local cycle &amp; van</span>
+              <span class="strip-value"
+                >N16, E5, E8, N5 &amp; N15 deliveries Wed &amp; Sat</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="plants"
+        class="section section-paper"
+        aria-labelledby="plants-heading"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <h2 id="plants-heading">Plants currently available</h2>
+              <p class="section-copy">
+                Restocked each Thursday morning from UK nurseries and local
+                growers. Every plant is potted in peat-free compost, watered in
+                the glasshouse, and checked before going onto the benches.
+              </p>
+            </div>
+
+            <div
+              class="filter-group"
+              role="group"
+              aria-label="Filter plants by light level"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All plants
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="shade"
+                aria-pressed="false"
+              >
+                Low light &amp; shade
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="indirect"
+                aria-pressed="false"
+              >
+                Bright indirect
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="hardy"
+                aria-pressed="false"
+              >
+                Courtyard &amp; hardy
+              </button>
+            </div>
+          </div>
+
+          <div class="plants-layout">
+            <figure class="editorial-frame plants-photo">
+              <img
+                src="images/plants-benches.jpg"
+                alt="Slatted timber plant benches inside the Fern & Clay greenhouse lined with ferns, foliage plants, and matte terracotta pots."
+                width="1200"
+                height="900"
+                loading="lazy"
+              />
+              <figcaption>
+                The rear glasshouse benches on Thursday afternoon. Unglazed
+                Italian and Yorkshire terracotta pots (10 cm to 28 cm) sit
+                beneath the staging from £5 to £26.
+              </figcaption>
+            </figure>
+
+            <div class="plants-ledger-wrap">
+              <p id="plants-status" class="ledger-status" aria-live="polite">
+                Showing 8 plants on the benches
+              </p>
+              <ul class="plant-list" id="plant-list">
+                <li class="plant-item" data-light="shade">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Boston Fern</h3>
+                      <span class="botanical">Nephrolepis exaltata</span>
+                    </div>
+                    <p class="plant-notes">
+                      Full arching fronds for cool hallways or steamy bathrooms;
+                      keep soil evenly moist and misted away from radiators.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£18</span>
+                    <span class="plant-size">14 cm terracotta</span>
+                    <span class="plant-stock">In stock</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="shade">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Cast Iron Plant</h3>
+                      <span class="botanical">Aspidistra elatior</span>
+                    </div>
+                    <p class="plant-notes">
+                      Slow-growing Victorian staple for dim corners and draughty
+                      landings; tolerates missed waterings without complaint.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£34</span>
+                    <span class="plant-size">17 cm pot</span>
+                    <span class="plant-stock">In stock</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="shade">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Maidenhair Fern</h3>
+                      <span class="botanical"
+                        >Adiantum raddianum ‘Fragrans’</span
+                      >
+                    </div>
+                    <p class="plant-notes">
+                      Fine papery leaflets on dark wire-thin stems; prefers
+                      north-facing sills and soil that never dries right out.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£15</span>
+                    <span class="plant-size">12 cm terracotta</span>
+                    <span class="plant-stock is-low">4 left</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="indirect">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Kentia Palm</h3>
+                      <span class="botanical">Howea forsteriana</span>
+                    </div>
+                    <p class="plant-notes">
+                      Graceful parlour palm suited to tall rooms out of harsh
+                      midday sun; water deeply once the top third dries.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£78</span>
+                    <span class="plant-size">24 cm terracotta</span>
+                    <span class="plant-stock is-low">3 left</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="indirect">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Rubber Plant</h3>
+                      <span class="botanical">Ficus elastica ‘Burgundy’</span>
+                    </div>
+                    <p class="plant-notes">
+                      Thick, dark-olive leaves that hold colour in bright
+                      filtered light; prefers a slightly dry winter rest between
+                      waterings.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£32</span>
+                    <span class="plant-size">19 cm pot</span>
+                    <span class="plant-stock">In stock</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="indirect">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Swiss Cheese Vine</h3>
+                      <span class="botanical">Monstera adansonii</span>
+                    </div>
+                    <p class="plant-notes">
+                      Trailing or climbing aroid with fenestrated foliage; water
+                      when the top two centimetres feel dry to the touch.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£24</span>
+                    <span class="plant-size">15 cm pot</span>
+                    <span class="plant-stock">In stock</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="hardy">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Olive Tree</h3>
+                      <span class="botanical">Olea europaea</span>
+                    </div>
+                    <p class="plant-notes">
+                      Silver-green evergreen for sunny front steps, balconies,
+                      or unheated porches; needs sharp gritty drainage.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£48</span>
+                    <span class="plant-size">21 cm terracotta</span>
+                    <span class="plant-stock is-low">5 left</span>
+                  </div>
+                </li>
+
+                <li class="plant-item" data-light="hardy">
+                  <div class="plant-main">
+                    <div class="plant-title-row">
+                      <h3>Rosemary</h3>
+                      <span class="botanical">Salvia rosmarinus</span>
+                    </div>
+                    <p class="plant-notes">
+                      Tough woody kitchen herb hardened outdoors; thrives in
+                      full sun and lean compost mixed with horticultural grit.
+                    </p>
+                  </div>
+                  <div class="plant-meta">
+                    <span class="plant-price">£12</span>
+                    <span class="plant-size">15 cm terracotta</span>
+                    <span class="plant-stock">In stock</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="plant-care"
+        class="section section-linen"
+        aria-labelledby="care-heading"
+      >
+        <div class="container">
+          <div class="care-grid">
+            <div class="care-story">
+              <h2 id="care-heading">Practical plant-care help</h2>
+              <p class="section-copy">
+                Most plants struggle from mismatched watering, cold window
+                draughts, or compacted roots rather than anything rare. Bring
+                yours to the potting bench or check our seasonal care notes.
+              </p>
+
+              <figure class="editorial-frame care-photo">
+                <img
+                  src="images/plant-care.jpg"
+                  alt="A worn timber potting bench with unglazed terracotta pots, dark peat-free soil, linen cloth, secateurs, an aged brass watering can, and fern fronds."
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                />
+              </figure>
+
+              <div class="service-blocks">
+                <article class="service-block">
+                  <h3>In-shop repotting</h3>
+                  <p>
+                    Bring a root-bound plant and a pot—or choose an unglazed
+                    terracotta pot from our shelves. We tease out compacted
+                    roots, trim dead growth, and pot it up in our peat-free bark
+                    and loam mixes. <strong>£6</strong> up to 14 cm pots;
+                    <strong>£12</strong> for larger specimens, compost included.
+                    Drop in Tuesday to Friday.
+                  </p>
+                </article>
+
+                <article class="service-block">
+                  <h3>Plant clinic</h3>
+                  <p>
+                    Not sure why leaves are dropping or spotting? Bring the
+                    plant—or a clear daylight photo of its leaves and soil
+                    surface—and we will check for scale, spider mites, root rot,
+                    and light levels free of charge.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="care-faq">
+              <h3 class="care-faq-heading">Common bench questions</h3>
+              <p class="care-faq-intro">
+                Tap a topic for clear advice tailored to London flats and winter
+                heating.
+              </p>
+
+              <div class="accordion">
+                <details class="accordion-item" open>
+                  <summary>How often should I water in winter?</summary>
+                  <div class="accordion-body">
+                    <p>
+                      Daylight in London drops sharply from November to
+                      February, so most foliage plants slow down. Let the top
+                      3–4 cm of compost dry before watering thoroughly in the
+                      sink, and empty terracotta saucers after ten minutes so
+                      roots never sit in cold water.
+                    </p>
+                  </div>
+                </details>
+
+                <details class="accordion-item">
+                  <summary>
+                    Why are my fern fronds turning brown and crisp?
+                  </summary>
+                  <div class="accordion-body">
+                    <p>
+                      Dry air near radiators is almost always the cause. Move
+                      ferns at least a metre from heat sources, stand pots on a
+                      tray of damp gravel, and snip fully browned fronds cleanly
+                      at the base rather than pulling them.
+                    </p>
+                  </div>
+                </details>
+
+                <details class="accordion-item">
+                  <summary>Lower leaves are turning yellow</summary>
+                  <div class="accordion-body">
+                    <p>
+                      One older bottom leaf yellowing every few weeks is normal
+                      growth turnover. If several turn yellow at once while the
+                      compost feels soggy, check that the inner nursery pot has
+                      clear drainage holes and ease off watering.
+                    </p>
+                  </div>
+                </details>
+
+                <details class="accordion-item">
+                  <summary>Small black flies hovering around the soil</summary>
+                  <div class="accordion-body">
+                    <p>
+                      Fungus gnats lay eggs in damp organic compost. Let the
+                      upper layer dry between waterings, water from the bottom
+                      via the saucer, and top-dress the pot with a centimetre of
+                      fine washed grit—we bag small amounts at the counter.
+                    </p>
+                  </div>
+                </details>
+
+                <details class="accordion-item">
+                  <summary>
+                    Should I feed plants between November and March?
+                  </summary>
+                  <div class="accordion-body">
+                    <p>
+                      Hold off on liquid fertiliser until new spring shoots
+                      appear in late March. Feeding dormant roots builds up
+                      mineral salts in the pot and can scorch fine root hairs.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="workshops"
+        class="section section-green"
+        aria-labelledby="workshops-heading"
+      >
+        <div class="container">
+          <div class="workshops-header">
+            <div>
+              <h2 id="workshops-heading">Small workshops in the glasshouse</h2>
+              <p class="section-copy">
+                Quiet evening and Saturday morning sessions around our long
+                timber table. Each group is capped at eight people, with tools,
+                peat-free compost, terracotta pots, and pot tea included.
+              </p>
+            </div>
+          </div>
+
+          <div class="workshops-layout">
+            <figure class="editorial-frame workshop-photo">
+              <img
+                src="images/potting-workshop.jpg"
+                alt="Hands potting a fern into an unglazed terracotta pot at a long weathered timber table inside the brick-and-glass greenhouse."
+                width="1200"
+                height="900"
+                loading="lazy"
+              />
+              <figcaption>
+                Saturday morning potting around the oak table. Aprons and
+                hand-washing brushes are provided; bring warm layers in winter.
+              </figcaption>
+            </figure>
+
+            <div class="workshop-list">
+              <article class="workshop-card">
+                <div class="workshop-meta">
+                  <span>Saturday 5 December</span>
+                  <span>10:00 – 12:00</span>
+                </div>
+                <h3>Fern &amp; Terracotta Potting</h3>
+                <p>
+                  Choose a woodland fern, mix a moisture-retentive peat-free
+                  blend with bark and grit, and learn how to crock and pot into
+                  aged terracotta to take home.
+                </p>
+                <div class="workshop-footer">
+                  <span class="workshop-price">£42 · 3 places left</span>
+                  <button
+                    type="button"
+                    class="button button-terracotta reserve-btn"
+                    data-workshop="Fern & Terracotta Potting (Sat 5 Dec, 10:00–12:00)"
+                  >
+                    Reserve a place
+                  </button>
+                </div>
+              </article>
+
+              <article class="workshop-card">
+                <div class="workshop-meta">
+                  <span>Thursday 10 December</span>
+                  <span>18:30 – 20:00</span>
+                </div>
+                <h3>Winter Care for Houseplants</h3>
+                <p>
+                  Practical troubleshooting for low winter light, radiator air,
+                  dormant watering, and pest checks. Bring one plant from home
+                  if you would like us to look at it together.
+                </p>
+                <div class="workshop-footer">
+                  <span class="workshop-price">£28 · 5 places left</span>
+                  <button
+                    type="button"
+                    class="button button-terracotta reserve-btn"
+                    data-workshop="Winter Care for Houseplants (Thu 10 Dec, 18:30–20:00)"
+                  >
+                    Reserve a place
+                  </button>
+                </div>
+              </article>
+
+              <article class="workshop-card">
+                <div class="workshop-meta">
+                  <span>Saturday 12 December</span>
+                  <span>10:00 – 12:00</span>
+                </div>
+                <h3>Propagating &amp; Dividing Ferns</h3>
+                <p>
+                  Step-by-step division of mature Boston and maidenhair ferns,
+                  root care, and potting three young divisions into 10 cm
+                  terracotta pots.
+                </p>
+                <div class="workshop-footer">
+                  <span class="workshop-price">£46 · 2 places left</span>
+                  <button
+                    type="button"
+                    class="button button-terracotta reserve-btn"
+                    data-workshop="Propagating & Dividing Ferns (Sat 12 Dec, 10:00–12:00)"
+                  >
+                    Reserve a place
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div id="workshop-booking" class="booking-panel" hidden>
+            <div class="booking-panel-head">
+              <div>
+                <h3>Hold a bench space</h3>
+                <p class="booking-subtitle">
+                  No payment is taken online—we hold your seat and take payment
+                  at the counter on arrival.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="close-booking"
+                id="close-booking"
+                aria-label="Close booking form"
+              >
+                Close
+              </button>
+            </div>
+
+            <form id="booking-form" class="booking-form" novalidate>
+              <div class="form-row">
+                <label for="booking-workshop">Workshop</label>
+                <select id="booking-workshop" name="workshop" required>
+                  <option
+                    value="Fern & Terracotta Potting (Sat 5 Dec, 10:00–12:00)"
+                  >
+                    Fern &amp; Terracotta Potting — Sat 5 Dec, 10:00–12:00 (£42)
+                  </option>
+                  <option
+                    value="Winter Care for Houseplants (Thu 10 Dec, 18:30–20:00)"
+                  >
+                    Winter Care for Houseplants — Thu 10 Dec, 18:30–20:00 (£28)
+                  </option>
+                  <option
+                    value="Propagating & Dividing Ferns (Sat 12 Dec, 10:00–12:00)"
+                  >
+                    Propagating &amp; Dividing Ferns — Sat 12 Dec, 10:00–12:00
+                    (£46)
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="booking-name">Your name</label>
+                  <input
+                    id="booking-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    placeholder="e.g. Hannah Patel"
+                  />
+                </div>
+
+                <div class="form-row">
+                  <label for="booking-email">Email address</label>
+                  <input
+                    id="booking-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    placeholder="you@example.com"
+                  />
+                </div>
+
+                <div class="form-row">
+                  <label for="booking-places">Places</label>
+                  <select id="booking-places" name="places">
+                    <option value="1">1 place</option>
+                    <option value="2">2 places</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="booking-note"
+                  >Optional note (e.g. a plant you plan to bring)</label
+                >
+                <input
+                  id="booking-note"
+                  name="note"
+                  type="text"
+                  placeholder="Optional"
+                />
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="button button-primary">
+                  Request bench space
+                </button>
+                <p
+                  id="booking-feedback"
+                  class="booking-feedback"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="delivery"
+        class="section section-paper"
+        aria-labelledby="delivery-heading"
+      >
+        <div class="container">
+          <div class="delivery-grid">
+            <figure class="editorial-frame delivery-photo">
+              <img
+                src="images/shopfront.jpg"
+                alt="The weathered brick and forest-green painted timber shopfront of Fern & Clay in Stoke Newington, with potted rosemary, olive tree, and ferns on the pavement."
+                width="1200"
+                height="900"
+                loading="lazy"
+              />
+            </figure>
+
+            <div class="delivery-content">
+              <h2 id="delivery-heading">
+                Local delivery &amp; cold-weather packing
+              </h2>
+              <p class="section-copy">
+                Heavy terracotta pots and tall palms are awkward on the bus. We
+                deliver around north and east London by cargo bike and small van
+                twice a week.
+              </p>
+
+              <dl class="detail-list">
+                <div class="detail-row">
+                  <dt>Delivery windows</dt>
+                  <dd>
+                    Wednesday and Saturday afternoons, between 13:00 and 17:00.
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Postcodes covered</dt>
+                  <dd>
+                    Stoke Newington (N16), Clapton (E5), Dalston (E8), Highbury
+                    (N5), and Stamford Hill (N15).
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Delivery fee</dt>
+                  <dd>
+                    £5 flat local charge, or free for shop orders over £65.
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Winter protection</dt>
+                  <dd>
+                    Whenever temperatures fall below 5°C, plants travel wrapped
+                    in brown kraft paper and breathable fleece.
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt>Ordering from home</dt>
+                  <dd>
+                    Email
+                    <a href="mailto:hello@fernandclay.london"
+                      >hello@fernandclay.london</a
+                    >
+                    or ring <a href="tel:+442079460812">020 7946 0812</a> and we
+                    can photograph what is on the benches that day.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="visit"
+        class="section section-linen"
+        aria-labelledby="visit-heading"
+      >
+        <div class="container">
+          <div class="visit-header">
+            <h2 id="visit-heading">Visit &amp; opening hours</h2>
+            <p class="section-copy">
+              Find us on the quiet stretch of Church Street opposite the
+              Clissold Park east gate. Dogs on short leads are welcome in both
+              the front shop and glasshouse.
+            </p>
+          </div>
+
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3>Opening hours</h3>
+              <dl class="hours-table">
+                <div class="hours-row">
+                  <dt>Monday</dt>
+                  <dd>Closed (watering &amp; nursery run)</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Tuesday</dt>
+                  <dd>10:00 – 18:00</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Wednesday</dt>
+                  <dd>10:00 – 18:00</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Thursday</dt>
+                  <dd>10:00 – 18:00</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Friday</dt>
+                  <dd>10:00 – 18:00</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Saturday</dt>
+                  <dd>09:30 – 17:30</dd>
+                </div>
+                <div class="hours-row">
+                  <dt>Sunday</dt>
+                  <dd>10:30 – 16:00</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="visit-card">
+              <h3>Address &amp; getting here</h3>
+              <address class="shop-address">
+                <strong>Fern &amp; Clay</strong><br />
+                48 Stoke Newington Church Street<br />
+                London N16 0NB
+              </address>
+              <ul class="visit-notes">
+                <li>
+                  <strong>Overground:</strong> 6 minutes on foot from Stoke
+                  Newington station; 11 minutes from Rectory Road.
+                </li>
+                <li>
+                  <strong>Buses:</strong> Routes 73, 393, and 476 stop within
+                  two minutes of the shopfront.
+                </li>
+                <li>
+                  <strong>Step-free access:</strong> Level entry into the front
+                  shop. The rear glasshouse has a narrow cobbled threshold, and
+                  we gladly bring pots and compost out to the front table.
+                </li>
+              </ul>
+            </div>
+
+            <div class="visit-card">
+              <h3>Contact</h3>
+              <dl class="contact-list">
+                <div>
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:hello@fernandclay.london"
+                      >hello@fernandclay.london</a
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt>Telephone</dt>
+                  <dd><a href="tel:+442079460812">020 7946 0812</a></dd>
+                </div>
+                <div>
+                  <dt>Weekly stock notes</dt>
+                  <dd>
+                    Fresh plants and workshop openings posted every Thursday on
+                    the front chalkboard and at <span>@fernandclay.n16</span>.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Fern &amp; Clay</span>
+          <span class="footer-address"
+            >48 Stoke Newington Church Street, London N16 0NB</span
+          >
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer-links">
+            <li><a href="#plants">Plants</a></li>
+            <li><a href="#plant-care">Plant care</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#delivery">Delivery</a></li>
+            <li><a href="#visit">Visit</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
